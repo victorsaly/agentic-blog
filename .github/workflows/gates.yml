@@ -45,7 +45,7 @@ jobs:
         run: >-
           git fetch --quiet origin '+refs/heads/*:refs/remotes/origin/*'
           '+refs/tags/number/*:refs/tags/number/*'
-      - uses: actions/setup-node@v5
+      - uses: actions/setup-node@v6
         with:
           node-version-file: .node-version
       - run: npm ci --no-audit --no-fund

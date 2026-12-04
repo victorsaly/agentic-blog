@@ -30,7 +30,7 @@ jobs:
           ref: ${{ github.ref }}
           # Pushes made with GitHub's own token never start CI; BOT_TOKEN pushes as a person.
           token: ${{ secrets.BOT_TOKEN || github.token }}
-      - uses: actions/setup-node@v5
+      - uses: actions/setup-node@v6
         with:
           node-version-file: .node-version
       - run: npm ci --no-audit --no-fund
