@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@roadbook/core": "*",
-    "tsx": "^4.19.2",
+    "tsx": "^4.23.16",
     "yaml": "^2.6.1"
   },
   "devDependencies": {
